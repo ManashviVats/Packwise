@@ -1,0 +1,13 @@
+{
+  "name": "PackWise",
+  "short_name": "PackWise",
+  "description": "Save money on baggage fees with AI-powered packing recommendations",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#ffffff",
+  "theme_color": "#00BCD4",
+  "icons": [],
+  "categories": ["travel", "finance"]
+}
